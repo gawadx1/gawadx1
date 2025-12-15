@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>Building AI-powered products, including real-time voice chatbots and intelligent RAG systems.<br><br>👯 I’m looking to collaborate on<br>AI/ML projects, especially those related to deep learning, computer vision, and startup-ready SaaS products.<br><br>🤝 I’m looking for help with<br>Scaling AI applications, improving model performance, and exploring innovative SaaS ideas.<br><br>🌱 I’m currently learning<br>Advanced machine learning, data preprocessing, MLOps, and production-level AI system design.<br><br>💬 Ask me about<br>AI startups, RAG systems, Whisper + GPT voice bots, VLM models, and building MVPs with minimal budget.<br><br>⚡ Fun fact<br>I love turning complex AI concepts into real products — sometimes with nothing but free tools and a good idea.<br>
+🔭 I’m currently working on<br>Building AI-powered products, including real-time voice chatbots and intelligent RAG systems.<br>
 
 
 ## 🌐 Socials:
