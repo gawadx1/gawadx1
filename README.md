@@ -41,7 +41,7 @@
 <a href="abdullah.abdelgawwad@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>&nbsp;
-<a href="https://www.kaggle.com/elgawad" target="_blank">
+<a href="https://www.kaggle.com/gawadx01" target="_blank">
 <img src="https://img.shields.io/badge/Kaggle-035a7d?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
 </a>&nbsp;
 <a href="https://www.instagram.com/gawadx1/" target="_blank">
